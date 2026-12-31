@@ -1,0 +1,12 @@
+parameter,value,description
+psi,0.185314470627098,share of households without wealth (hand-to-mouth) in the flexible-wage HANK; calibrated to the share at the borrowing limit
+beta,0.9966152403175421,discount factor of savers that clears the asset market at the steady state (given psi)
+DEBT_GDP,0.072,government debt in the steady state as a share of annual GDP (sets BG_SS of the model)
+SD_TOT,0.984,standard deviation of log income of households (calibrated income process)
+RHO1,0.996,autocorrelation of the persistent income component (Garcia et al., 2024, table 5)
+RHO2,0.145,autocorrelation of the transitory income component (Garcia et al., 2024, table 5)
+SD2,0.378,unconditional standard deviation of the transitory income component (Garcia et al., 2024, table 5)
+psi_search,0.18797265971118776,share of households without wealth in the search HANK (calibrated to the share at the borrowing limit)
+beta_search,0.9972895148370421,discount factor of savers in the search HANK (clears the asset market at the steady state)
+BG_SS_SEARCH,0.923635,steady-state government debt of the search HANK (level, as in the model file)
+DROP_SEARCH,0.3,fall of consumption in unemployment that sets the share of income shared inside households without wealth (Graves 2025 table 1)

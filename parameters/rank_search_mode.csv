@@ -1,0 +1,39 @@
+model,parameter,value
+rank_search,stderr eps_kappa,0.048003572256004164
+rank_search,stderr eps_varrho,0.01880966891818607
+rank_search,stderr eps_varomega,0.018841359781185247
+rank_search,stderr eps_rhox,0.1429442224372887
+rank_search,stderr eps_z,0.00922268781902114
+rank_search,stderr eps_a,0.0026016695641138303
+rank_search,stderr eps_yCo,0.06679865171666428
+rank_search,stderr eps_zetao,0.0007159933864122864
+rank_search,stderr eps_zetau,0.005901547447694376
+rank_search,stderr eps_eR,0.0015203896798100115
+rank_search,stderr eps_zf,0.01140169740397316
+rank_search,PHI,5.000088635866398
+rank_search,GAMA,0.5985797210482335
+rank_search,ETA,2.8013299775064446
+rank_search,PSI,0.0029946286325099234
+rank_search,ETASTAR,0.2117748716696788
+rank_search,VARPHI,0.18225120279836463
+rank_search,MU,0.7822854415664923
+rank_search,SIGMA_CTIL,0.35666880719937233
+rank_search,THETA_W,0.823416253749662
+rank_search,VARTHETA_W,0.15640355021477317
+rank_search,THETA_H,0.35356521505377775
+rank_search,VARTHETA_H,0.5117780993377202
+rank_search,THETA_F,0.8105108950258995
+rank_search,VARTHETA_F,0.7065480326278782
+rank_search,RHO_R,0.8153636537358778
+rank_search,ALPHA_PI,1.4568362486928272
+rank_search,ALPHA_Y,0.18567916285978603
+rank_search,RHO_kappa,0.7368652652015137
+rank_search,RHO_varrho,0.8532868107035658
+rank_search,RHO_varomega,0.6501913058596347
+rank_search,RHO_rhox,0.9104507428237112
+rank_search,RHO_z,0.7926366506118648
+rank_search,RHO_a,0.3194062920344038
+rank_search,RHO_yCo,0.9408220327640323
+rank_search,RHO_zetao,0.8718485085317714
+rank_search,RHO_zetau,0.8175331452009127
+rank_search,RHO_zf,0.8788220486499263

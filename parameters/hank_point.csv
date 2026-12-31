@@ -1,0 +1,103 @@
+model,parameter,value
+hank_flex,stderr eps_yCo,0.07154393609600751
+hank_flex,stderr eps_varrho,0.025900804425352243
+hank_flex,stderr eps_kappa,0.04266652400306055
+hank_flex,stderr eps_varomega,0.06394798933590065
+hank_flex,stderr eps_z,0.008100835338029019
+hank_flex,stderr eps_a,0.008015684709163346
+hank_flex,stderr eps_zetao,0.0007359080904801777
+hank_flex,stderr eps_zetau,0.007128143808167344
+hank_flex,stderr eps_eR,0.00153464486210299
+hank_flex,stderr eps_zf,0.009970335579009384
+hank_flex,PHI,5.0437584836779585
+hank_flex,PSI,0.0036288447307881075
+hank_flex,ETA,5.2198537523533695
+hank_flex,ETASTAR,0.24410630524333432
+hank_flex,GAMA,3.506288191011231
+hank_flex,THETA_H,0.17691489640514546
+hank_flex,VARTHETA_H,0.47003405846277074
+hank_flex,THETA_F,0.8478485075315081
+hank_flex,VARTHETA_F,0.624306422079609
+hank_flex,RHO_R,0.828948387158417
+hank_flex,ALPHA_PI,1.499956944350416
+hank_flex,ALPHA_Y,0.13878029657543337
+hank_flex,RHO_yCo,0.9393774384224918
+hank_flex,RHO_varrho,0.902392483954475
+hank_flex,RHO_kappa,0.9263420535713789
+hank_flex,RHO_varomega,0.6569122449229973
+hank_flex,RHO_z,0.7579146309747467
+hank_flex,RHO_a,0.2798633539667265
+hank_flex,RHO_zetao,0.8801872824338941
+hank_flex,RHO_zetau,0.7759978779030662
+hank_flex,RHO_zf,0.8862175593353224
+hank_calvo,stderr eps_yCo,0.07140994349969623
+hank_calvo,stderr eps_varrho,0.026040627372247424
+hank_calvo,stderr eps_kappa,0.031163893325063998
+hank_calvo,stderr eps_varomega,0.07446611363866527
+hank_calvo,stderr eps_z,0.009007297443248106
+hank_calvo,stderr eps_a,0.008467646730365963
+hank_calvo,stderr eps_zetao,0.0007410651405659861
+hank_calvo,stderr eps_zetau,0.007538369707106877
+hank_calvo,stderr eps_eR,0.001490058477703229
+hank_calvo,stderr eps_zf,0.010719943352352995
+hank_calvo,PHI,1.5238555055165706
+hank_calvo,PSI,0.0038164479310010954
+hank_calvo,ETA,4.552654580200557
+hank_calvo,ETASTAR,0.25592407490738556
+hank_calvo,GAMA,4.228952414200151
+hank_calvo,THETA_W,0.816348962220113
+hank_calvo,VARTHETA_W,0.18229422021374242
+hank_calvo,THETA_H,0.22152410782056545
+hank_calvo,VARTHETA_H,0.5089015453617066
+hank_calvo,THETA_F,0.829769784975312
+hank_calvo,VARTHETA_F,0.6502059748411008
+hank_calvo,RHO_R,0.8375373379508846
+hank_calvo,ALPHA_PI,1.505039145832533
+hank_calvo,ALPHA_Y,0.1460872800518576
+hank_calvo,RHO_yCo,0.9387220101799589
+hank_calvo,RHO_varrho,0.8614201016230519
+hank_calvo,RHO_kappa,0.8980738716929586
+hank_calvo,RHO_varomega,0.6420494589280894
+hank_calvo,RHO_z,0.7612924751057859
+hank_calvo,RHO_a,0.28078517401878766
+hank_calvo,RHO_zetao,0.8807222988000029
+hank_calvo,RHO_zetau,0.7664873726910233
+hank_calvo,RHO_zf,0.874279290097254
+hank_search,stderr eps_kappa,0.051694389454789595
+hank_search,stderr eps_varrho,0.023540243086626444
+hank_search,stderr eps_varomega,0.04548871687803554
+hank_search,stderr eps_rhox,0.15110179420706
+hank_search,stderr eps_z,0.009207993404717412
+hank_search,stderr eps_a,0.0028813630834031764
+hank_search,stderr eps_yCo,0.07309760064276391
+hank_search,stderr eps_zetao,0.0007374827254281005
+hank_search,stderr eps_zetau,0.00669223209851122
+hank_search,stderr eps_eR,0.0015234607352818956
+hank_search,stderr eps_zf,0.008820285810952594
+hank_search,PHI,5.26055938804483
+hank_search,GAMA,1.9223458101880733
+hank_search,ETA,2.921711157236625
+hank_search,PSI,0.0033017613830309375
+hank_search,ETASTAR,0.25258787951364886
+hank_search,VARPHI,0.2650502332527579
+hank_search,MU,0.7521601541142994
+hank_search,SIGMA_CTIL,0.3473324714404677
+hank_search,THETA_W,0.834612572637288
+hank_search,VARTHETA_W,0.19605220170177098
+hank_search,THETA_H,0.34443287244782134
+hank_search,VARTHETA_H,0.5120380823665724
+hank_search,THETA_F,0.8048461607092335
+hank_search,VARTHETA_F,0.676140616671607
+hank_search,RHO_R,0.8337724127202454
+hank_search,ALPHA_PI,1.4992724052002613
+hank_search,ALPHA_Y,0.17515051114349317
+hank_search,RHO_kappa,0.759001765120208
+hank_search,RHO_varrho,0.829297570619756
+hank_search,RHO_varomega,0.5544154485679519
+hank_search,RHO_rhox,0.8967532130132967
+hank_search,RHO_z,0.7654856487065226
+hank_search,RHO_a,0.3463289888160929
+hank_search,RHO_yCo,0.9302906066991333
+hank_search,RHO_zetao,0.8727157313380101
+hank_search,RHO_zetau,0.7921790324927963
+hank_search,RHO_zf,0.9151746238122282
